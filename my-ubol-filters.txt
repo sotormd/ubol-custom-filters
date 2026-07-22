@@ -1,0 +1,16 @@
+open.spotify.com###Desktop_PanelContainer_Id
+open.spotify.com##a[draggable][data-encore-id][href]
+open.spotify.com##button.e-10451-legacy-button.e-10451-legacy-button-tertiary.e-10451-overflow-wrap-anywhere.encore-text-body-small-bold.e-10451-button-tertiary--condensed-all.e-10451-button-tertiary--text-subdued.encore-internal-color-text-subdued.sXjzYBob5Y4psogB
+open.spotify.com##div.Hln1Dms3QOQ7pvLw
+open.spotify.com##div.LayoutResizer__resize-bar.LayoutResizer__inline-start
+open.spotify.com##div.O0Nd1A1LVGMf7xi_.qLlzLghnvcCySJ8T
+open.spotify.com##div.WhDogzQwSAwEfE7F.Ltz8hFoxXpck1XAk
+open.spotify.com##div.YZ3y8n8ToUt_xDKt
+open.spotify.com##div.YZ3y8n8ToUt_xDKt.MZyYJf3i00YTL4FP.po8s7jl0kxg30Oe3
+open.spotify.com##div.jopwK3Aj8es35ujg
+open.spotify.com##div.nGNsefRulpsAkpRc.q8mQFn7r8UYsKdHE._H2ZzS_Atuwx6wh9.tMFkXbMSXNUegQIu.aIU4qABgiIgjAEyD.LUVEWqx9qW4kwbPr.C2vATbKl0MDEq09a.DSes_Z2f48QaZ1s0.eOI7g5Zd6esLuCCb.LJCjURMQBE6o9exj.EYdwwRebZIgjbKy_.j3SHhp1yEwUOoay8
+open.spotify.com##div.qnPIl9fdY2o_u8Hw
+open.spotify.com##div.vfI4ba4_zTQuZC5K
+open.spotify.com##div.zjCIcN96KsMfWwRo
+open.spotify.com##nav > div > div > div:nth-of-type(1)
+open.spotify.com##span.e-10451-overflow-wrap-anywhere.e-10451-button-primary__inner.encore-inverted-light-set.e-10451-legacy-button--small.n4Ttl1dgCKAPuFlK
