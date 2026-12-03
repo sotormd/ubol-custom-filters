@@ -1,3 +1,16 @@
+discord.com##div.body-md\/normal_RAOoio.errorMessage_Lj3xcc
+
 open.spotify.com##a[draggable][data-encore-id][href]
+open.spotify.com##div.BChB352NlzxjnbbziuLy.IqSV_Un9cfLOI1W225rV.c8WtSmcUC5DS9LmAULrb
 open.spotify.com##div.QTaJ5aMaWbcGbfG55xdG.HG_SAmNVHltVoZ6rrJ1Q
+open.spotify.com##div.wijdPZdlH8uUjO8AZ3w3
+open.spotify.com##span.e-101040-overflow-wrap-anywhere.e-101040-button-primary__inner.encore-inverted-light-set.e-101040-legacy-button--small.dU0IuWF0KN7aWu8cCtAT
+open.spotify.com##span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.encore-inverted-light-set.e-101111-legacy-button--small.dU0IuWF0KN7aWu8cCtAT
 open.spotify.com##span.e-10810-overflow-wrap-anywhere.e-10810-button-primary__inner.encore-inverted-light-set.e-10810-legacy-button--small.SZ6dK14JemqUjXTxMB9S
+open.spotify.com##span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverted-light-set.e-10860-legacy-button--small.SZ6dK14JemqUjXTxMB9S
+open.spotify.com##span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverted-light-set.e-10860-legacy-button--small.dU0IuWF0KN7aWu8cCtAT
+
+www.last.fm##button.btn-subscribe
+www.last.fm##div.subscribe-cta
+www.last.fm##p.mpu-subscription-upsell.mpu-subscription-upsell--mpu
+www.last.fm##section.promo-v3.hidden-xs
